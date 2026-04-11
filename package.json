@@ -51,7 +51,7 @@
     "ky": "^1.14.3",
     "md5": "^2.3.0",
     "mixpanel-browser": "^2.70.0",
-    "next": "^16.1.6",
+    "next": "^16.2.3",
     "next-intl": "^4.8.2",
     "nextjs-toploader": "^3.9.17",
     "p-queue": "^9.1.0",
